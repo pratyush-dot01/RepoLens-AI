@@ -1,0 +1,837 @@
+[
+  {
+    "id": "q01",
+    "split": "dev",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How are GitHub HTTPS repository URLs validated before cloning?",
+    "expected_file_path": "app/ingest.py",
+    "expected_symbol": "parse_github_url",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/ingest.py:function:parse_github_url:58-101:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q02",
+    "split": "dev",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "What happens when a cloned repository exceeds the configured size limit?",
+    "expected_file_path": "app/ingest.py",
+    "expected_symbol": "ingest_repository",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/ingest.py:function:ingest_repository:151-220:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q03",
+    "split": "dev",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does RepoLens AI prevent overwriting an already cloned repository?",
+    "expected_file_path": "app/ingest.py",
+    "expected_symbol": "ingest_repository",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/ingest.py:function:ingest_repository:151-220:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q04",
+    "split": "dev",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How are Python functions, classes, and methods extracted using AST?",
+    "expected_file_path": "app/parser.py",
+    "expected_symbol": "parse_python_source",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/parser.py:function:parse_python_source:155-259:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q05",
+    "split": "dev",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does the Markdown parser avoid splitting on # comments inside fenced code blocks?",
+    "expected_file_path": "app/parser.py",
+    "expected_symbol": "parse_markdown_source",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/parser.py:function:parse_markdown_source:262-351:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q06",
+    "split": "dev",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "Which directories and test files are ignored during repository discovery?",
+    "expected_file_path": "app/parser.py",
+    "expected_symbol": "discover_files",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/parser.py:function:_is_ignored_dir:55-57:p1",
+      "repo-lens-ai:app/parser.py:function:_is_ignored_file:60-71:p1",
+      "repo-lens-ai:app/parser.py:function:discover_files:98-140:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q07",
+    "split": "dev",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How are oversized code or Markdown elements split while preserving line numbers?",
+    "expected_file_path": "app/chunker.py",
+    "expected_symbol": "_split_lines_with_bounds",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/chunker.py:function:_split_lines_with_bounds:67-103:p1",
+      "repo-lens-ai:app/chunker.py:function:chunk_element:106-159:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q08",
+    "split": "dev",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does EmbeddingModel apply the BGE query instruction when encoding queries?",
+    "expected_file_path": "app/embeddings.py",
+    "expected_symbol": "embed_query",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/embeddings.py:method:EmbeddingModel.__init__:24-39:p1",
+      "repo-lens-ai:app/embeddings.py:method:EmbeddingModel.embed_query:59-71:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q09",
+    "split": "dev",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does tokenize_code_and_text handle snake_case and camelCase identifiers?",
+    "expected_file_path": "app/index.py",
+    "expected_symbol": "tokenize_code_and_text",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/index.py:function:tokenize_code_and_text:70-90:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q10",
+    "split": "dev",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How are application settings loaded and validated from environment variables in Settings?",
+    "expected_file_path": "app/config.py",
+    "expected_symbol": "Settings",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/config.py:class:Settings:43-68:p1",
+      "repo-lens-ai:app/config.py:method:Settings.from_env:85-136:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q11",
+    "split": "dev",
+    "category": "cross_file_flow",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does reciprocal_rank_fusion combine dense and BM25 rankings in retrieve_hybrid_rrf?",
+    "expected_file_path": "app/retrieve.py",
+    "expected_symbol": "reciprocal_rank_fusion",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/retrieve.py:function:reciprocal_rank_fusion:21-63:p1",
+      "repo-lens-ai:app/retrieve.py:function:retrieve_hybrid_rrf:160-196:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q12",
+    "split": "dev",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does CrossEncoderReranker score and reorder retrieval candidates?",
+    "expected_file_path": "app/retrieve.py",
+    "expected_symbol": "CrossEncoderReranker",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/retrieve.py:method:CrossEncoderReranker.rerank:84-112:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q13",
+    "split": "dev",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does _read_repository_file prevent path traversal and enforce file size limits?",
+    "expected_file_path": "app/agent.py",
+    "expected_symbol": "_read_repository_file",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/agent.py:function:_read_repository_file:169-247:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q14",
+    "split": "dev",
+    "category": "architecture",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How is the LangGraph agent workflow wired across nodes and conditional edges?",
+    "expected_file_path": "app/agent.py",
+    "expected_symbol": "build_agent_graph",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/agent.py:function:build_agent_graph:387-492:p1",
+      "repo-lens-ai:app/agent.py:function:build_agent_graph:493-587:p2"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q15",
+    "split": "dev",
+    "category": "cross_file_flow",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does POST /repositories/index clone, chunk, index, and lock a repository per repo_id?",
+    "expected_file_path": "app/service.py",
+    "expected_symbol": "index_repository_from_url",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/api.py:function:index_repository_endpoint:114-149:p1",
+      "repo-lens-ai:app/service.py:function:index_repository_from_url:91-128:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q16",
+    "split": "dev",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "Where is the main Flask application class defined and initialized?",
+    "expected_file_path": "src/flask/app.py",
+    "expected_symbol": "Flask",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/app.py:class:Flask:108-189:p1",
+      "pallets/flask:src/flask/app.py:method:Flask.__init__:308-361:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q17",
+    "split": "dev",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does Blueprint open resources and send static files?",
+    "expected_file_path": "src/flask/blueprints.py",
+    "expected_symbol": "Blueprint",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/blueprints.py:method:Blueprint.send_static_file:82-102:p1",
+      "pallets/flask:src/flask/blueprints.py:method:Blueprint.open_resource:104-128:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q18",
+    "split": "dev",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does Flask locate an application from the CLI using find_best_app and locate_app?",
+    "expected_file_path": "src/flask/cli.py",
+    "expected_symbol": "locate_app",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/cli.py:function:find_best_app:41-91:p1",
+      "pallets/flask:src/flask/cli.py:function:locate_app:241-264:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q19",
+    "split": "dev",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does ConfigAttribute bind configuration keys to class attributes?",
+    "expected_file_path": "src/flask/config.py",
+    "expected_symbol": "ConfigAttribute",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/config.py:class:ConfigAttribute:20-22:p1",
+      "pallets/flask:src/flask/config.py:method:ConfigAttribute.__get__:35-44:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q20",
+    "split": "dev",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does _AppCtxGlobals implement attribute and dictionary-like access on g?",
+    "expected_file_path": "src/flask/ctx.py",
+    "expected_symbol": "_AppCtxGlobals",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/ctx.py:class:_AppCtxGlobals:30-52:p1",
+      "pallets/flask:src/flask/ctx.py:method:_AppCtxGlobals.__getattr__:53-57:p1",
+      "pallets/flask:src/flask/ctx.py:method:_AppCtxGlobals.get:68-77:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q21",
+    "split": "dev",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does stream_with_context keep the request context alive for streaming responses?",
+    "expected_file_path": "src/flask/helpers.py",
+    "expected_symbol": "stream_with_context",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/helpers.py:function:stream_with_context:63-148:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q22",
+    "split": "dev",
+    "category": "cross_file_flow",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does Flask's jsonify function delegate to JSONProvider to build an HTTP JSON response?",
+    "expected_file_path": "src/flask/json/__init__.py",
+    "expected_symbol": "jsonify",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/json/__init__.py:function:jsonify:138-170:p1",
+      "pallets/flask:src/flask/json/provider.py:method:JSONProvider.response:89-105:p1",
+      "pallets/flask:src/flask/json/provider.py:method:DefaultJSONProvider.dumps:166-179:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q23",
+    "split": "dev",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does DefaultJSONProvider serialize unsupported Python types using _default?",
+    "expected_file_path": "src/flask/json/provider.py",
+    "expected_symbol": "_default",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/json/provider.py:function:_default:108-121:p1",
+      "pallets/flask:src/flask/json/provider.py:method:DefaultJSONProvider.dumps:166-179:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q24",
+    "split": "dev",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does create_logger set up logging handlers for a Flask app?",
+    "expected_file_path": "src/flask/logging.py",
+    "expected_symbol": "create_logger",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/logging.py:function:create_logger:58-79:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q25",
+    "split": "dev",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does SecureCookieSessionInterface open and save signed cookie sessions?",
+    "expected_file_path": "src/flask/sessions.py",
+    "expected_symbol": "SecureCookieSessionInterface",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/sessions.py:method:SecureCookieSessionInterface.open_session:323-335:p1",
+      "pallets/flask:src/flask/sessions.py:method:SecureCookieSessionInterface.save_session:337-385:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q26",
+    "split": "dev",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does Flask's make_response convert view return values into Response objects?",
+    "expected_file_path": "src/flask/app.py",
+    "expected_symbol": "make_response",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/app.py:method:Flask.make_response:1267-1364:p1",
+      "pallets/flask:src/flask/app.py:method:Flask.make_response:1365-1407:p2"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q27",
+    "split": "dev",
+    "category": "cross_file_flow",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does full_dispatch_request invoke preprocess_request, dispatch_request, and finalize_request?",
+    "expected_file_path": "src/flask/app.py",
+    "expected_symbol": "full_dispatch_request",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/app.py:method:Flask.full_dispatch_request:1023-1054:p1",
+      "pallets/flask:src/flask/app.py:method:Flask.finalize_request:1056-1090:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q28",
+    "split": "dev",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does Config.from_prefixed_env load FLASK_ environment variables?",
+    "expected_file_path": "src/flask/config.py",
+    "expected_symbol": "from_prefixed_env",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/config.py:method:Config.from_prefixed_env:126-185:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q29",
+    "split": "dev",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does Flask.wsgi_app push contexts, dispatch requests, and handle teardowns?",
+    "expected_file_path": "src/flask/app.py",
+    "expected_symbol": "wsgi_app",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/app.py:method:Flask.wsgi_app:1627-1677:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q30",
+    "split": "dev",
+    "category": "architecture",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does App.register_blueprint delegate blueprint registration in the Sans-IO layer?",
+    "expected_file_path": "src/flask/sansio/app.py",
+    "expected_symbol": "register_blueprint",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/sansio/app.py:method:App.register_blueprint:570-596:p1",
+      "pallets/flask:src/flask/sansio/blueprints.py:method:Blueprint.register:273-368:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q31",
+    "split": "held_out",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does index_repository avoid re-embedding unchanged chunks?",
+    "expected_file_path": "app/index.py",
+    "expected_symbol": "index_repository",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/index.py:function:_content_hash:61-67:p1",
+      "repo-lens-ai:app/index.py:function:index_repository:149-210:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q32",
+    "split": "held_out",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does ChunkMetadata serialize metadata into flat primitive values?",
+    "expected_file_path": "app/chunker.py",
+    "expected_symbol": "to_dict",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/chunker.py:method:ChunkMetadata.to_dict:30-45:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q33",
+    "split": "held_out",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does _validate_single_citation verify file paths, line ranges, and source snippets?",
+    "expected_file_path": "app/citations.py",
+    "expected_symbol": "_validate_single_citation",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/citations.py:function:_validate_single_citation:231-317:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q34",
+    "split": "held_out",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does extract_structured_response parse fenced JSON and skip malformed citations?",
+    "expected_file_path": "app/citations.py",
+    "expected_symbol": "extract_structured_response",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/citations.py:function:extract_structured_response:77-150:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q35",
+    "split": "held_out",
+    "category": "cross_file_flow",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does POST /ask validate repository status and invoke the LangGraph agent?",
+    "expected_file_path": "app/service.py",
+    "expected_symbol": "ask_repository_question",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/api.py:function:ask_question_endpoint:179-204:p1",
+      "repo-lens-ai:app/service.py:function:ask_repository_question:169-199:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q36",
+    "split": "held_out",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does _create_default_llm select between ChatOpenAI and ChatGroq?",
+    "expected_file_path": "app/agent.py",
+    "expected_symbol": "_create_default_llm",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/agent.py:function:_create_default_llm:363-384:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q37",
+    "split": "held_out",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does _build_tool_free_synthesis_messages prepare the final turn when step limits are reached?",
+    "expected_file_path": "app/agent.py",
+    "expected_symbol": "_build_tool_free_synthesis_messages",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/agent.py:function:_build_tool_free_synthesis_messages:333-360:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q38",
+    "split": "held_out",
+    "category": "architecture",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does the Streamlit frontend render verified citations and abstention warnings from /ask?",
+    "expected_file_path": "frontend/streamlit_app.py",
+    "expected_symbol": "_render_citations",
+    "expected_chunk_ids": [
+      "repo-lens-ai:frontend/streamlit_app.py:function:_render_citations:144-157:p1",
+      "repo-lens-ai:frontend/streamlit_app.py:function:main:160-259:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q39",
+    "split": "held_out",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does sanitize_collection_name generate valid ChromaDB collection names for repositories?",
+    "expected_file_path": "app/index.py",
+    "expected_symbol": "sanitize_collection_name",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/index.py:function:sanitize_collection_name:49-58:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q40",
+    "split": "held_out",
+    "category": "cross_file_flow",
+    "answerable": true,
+    "repository": "repo-lens-ai",
+    "question": "How does retrieve_hybrid coordinate dense search, BM25 search, RRF fusion, and cross-encoder reranking?",
+    "expected_file_path": "app/retrieve.py",
+    "expected_symbol": "retrieve_hybrid",
+    "expected_chunk_ids": [
+      "repo-lens-ai:app/retrieve.py:function:retrieve_hybrid_rrf:160-196:p1",
+      "repo-lens-ai:app/retrieve.py:function:retrieve_hybrid:199-230:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q41",
+    "split": "held_out",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does DispatchingJinjaLoader load templates across blueprints?",
+    "expected_file_path": "src/flask/templating.py",
+    "expected_symbol": "DispatchingJinjaLoader",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/templating.py:class:DispatchingJinjaLoader:49-53:p1",
+      "pallets/flask:src/flask/templating.py:method:DispatchingJinjaLoader.get_source:57-62:p1",
+      "pallets/flask:src/flask/templating.py:method:DispatchingJinjaLoader._iter_loaders:98-106:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q42",
+    "split": "held_out",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "Where is FlaskClient defined and how does session_transaction work?",
+    "expected_file_path": "src/flask/testing.py",
+    "expected_symbol": "FlaskClient",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/testing.py:class:FlaskClient:109-124:p1",
+      "pallets/flask:src/flask/testing.py:method:FlaskClient.session_transaction:135-183:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q43",
+    "split": "held_out",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does MethodView dispatch HTTP method requests?",
+    "expected_file_path": "src/flask/views.py",
+    "expected_symbol": "MethodView",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/views.py:class:MethodView:138-164:p1",
+      "pallets/flask:src/flask/views.py:method:MethodView.dispatch_request:182-191:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q44",
+    "split": "held_out",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "Where are Request properties like max_content_length and max_form_parts defined?",
+    "expected_file_path": "src/flask/wrappers.py",
+    "expected_symbol": "Request",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/wrappers.py:method:Request.max_content_length:59-86:p1",
+      "pallets/flask:src/flask/wrappers.py:method:Request.max_form_parts:119-140:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q45",
+    "split": "held_out",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does TaggedJSONSerializer tag and untag non-JSON types in Flask?",
+    "expected_file_path": "src/flask/json/tag.py",
+    "expected_symbol": "TaggedJSONSerializer",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/json/tag.py:class:TaggedJSONSerializer:219-248:p1",
+      "pallets/flask:src/flask/json/tag.py:method:TaggedJSONSerializer.tag:289-295:p1",
+      "pallets/flask:src/flask/json/tag.py:method:TaggedJSONSerializer.untag:297-307:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q46",
+    "split": "held_out",
+    "category": "architecture",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "What is the purpose of the Sans-IO architecture documented in Flask?",
+    "expected_file_path": "src/flask/sansio/README.md",
+    "expected_symbol": "Sans-IO",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/sansio/README.md:section:Sans-IO:1-6:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q47",
+    "split": "held_out",
+    "category": "function_lookup",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does setupmethod enforce setup checks on Scaffold methods?",
+    "expected_file_path": "src/flask/sansio/scaffold.py",
+    "expected_symbol": "setupmethod",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/sansio/scaffold.py:function:setupmethod:42-49:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q48",
+    "split": "held_out",
+    "category": "class_understanding",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does DebugFilesKeyError format error messages for missing multipart files?",
+    "expected_file_path": "src/flask/debughelpers.py",
+    "expected_symbol": "DebugFilesKeyError",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/debughelpers.py:method:DebugFilesKeyError.__init__:28-44:p1",
+      "pallets/flask:src/flask/debughelpers.py:method:DebugFilesKeyError.__str__:46-47:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q49",
+    "split": "held_out",
+    "category": "cross_file_flow",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does render_template compile and render Jinja templates with context processors?",
+    "expected_file_path": "src/flask/templating.py",
+    "expected_symbol": "render_template",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/templating.py:function:_render:123-133:p1",
+      "pallets/flask:src/flask/templating.py:function:render_template:136-148:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q50",
+    "split": "held_out",
+    "category": "implementation_detail",
+    "answerable": true,
+    "repository": "pallets/flask",
+    "question": "How does AppContext manage pushing and popping application and request contexts?",
+    "expected_file_path": "src/flask/ctx.py",
+    "expected_symbol": "AppContext",
+    "expected_chunk_ids": [
+      "pallets/flask:src/flask/ctx.py:method:AppContext.push:416-444:p1",
+      "pallets/flask:src/flask/ctx.py:method:AppContext.pop:446-504:p1"
+    ],
+    "verified": true
+  },
+  {
+    "id": "q51",
+    "split": "unanswerable",
+    "category": "unanswerable",
+    "answerable": false,
+    "repository": "repo-lens-ai",
+    "question": "Where is the PostgreSQL connection pool configured in RepoLens AI?",
+    "expected_answer": "not found",
+    "verified": true
+  },
+  {
+    "id": "q52",
+    "split": "unanswerable",
+    "category": "unanswerable",
+    "answerable": false,
+    "repository": "repo-lens-ai",
+    "question": "How does RepoLens AI store user session history in Redis?",
+    "expected_answer": "not found",
+    "verified": true
+  },
+  {
+    "id": "q53",
+    "split": "unanswerable",
+    "category": "unanswerable",
+    "answerable": false,
+    "repository": "repo-lens-ai",
+    "question": "Where does RepoLens AI implement OAuth2 and JWT user authentication?",
+    "expected_answer": "not found",
+    "verified": true
+  },
+  {
+    "id": "q54",
+    "split": "unanswerable",
+    "category": "unanswerable",
+    "answerable": false,
+    "repository": "repo-lens-ai",
+    "question": "How does RepoLens AI parse Rust and TypeScript repositories using tree-sitter?",
+    "expected_answer": "not found",
+    "verified": true
+  },
+  {
+    "id": "q55",
+    "split": "unanswerable",
+    "category": "unanswerable",
+    "answerable": false,
+    "repository": "repo-lens-ai",
+    "question": "Where does RepoLens AI implement a GraphRAG Neo4j knowledge graph?",
+    "expected_answer": "not found",
+    "verified": true
+  },
+  {
+    "id": "q56",
+    "split": "unanswerable",
+    "category": "unanswerable",
+    "answerable": false,
+    "repository": "pallets/flask",
+    "question": "Where is Flask's built-in GraphQL schema resolver implemented?",
+    "expected_answer": "not found",
+    "verified": true
+  },
+  {
+    "id": "q57",
+    "split": "unanswerable",
+    "category": "unanswerable",
+    "answerable": false,
+    "repository": "pallets/flask",
+    "question": "How does Flask's native Redis cluster ORM manage migrations?",
+    "expected_answer": "not found",
+    "verified": true
+  },
+  {
+    "id": "q58",
+    "split": "unanswerable",
+    "category": "unanswerable",
+    "answerable": false,
+    "repository": "pallets/flask",
+    "question": "Where does Flask implement its built-in gRPC protobuf server?",
+    "expected_answer": "not found",
+    "verified": true
+  },
+  {
+    "id": "q59",
+    "split": "unanswerable",
+    "category": "unanswerable",
+    "answerable": false,
+    "repository": "pallets/flask",
+    "question": "How does Flask configure built-in Kafka consumer groups for background tasks?",
+    "expected_answer": "not found",
+    "verified": true
+  },
+  {
+    "id": "q60",
+    "split": "unanswerable",
+    "category": "unanswerable",
+    "answerable": false,
+    "repository": "pallets/flask",
+    "question": "Where does Flask define its built-in WebAssembly runtime compiler?",
+    "expected_answer": "not found",
+    "verified": true
+  }
+]

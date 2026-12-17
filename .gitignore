@@ -1,0 +1,39 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local data, cloned repositories & vector/keyword databases
+data/*
+!data/repositories/
+data/repositories/*
+!data/repositories/.gitkeep
+data/chroma/
+data/bm25/
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated evaluation outputs & temporary files
+eval/*.csv
+*.tmp
+*.temp
+*.log
+.DS_Store
+Thumbs.db
